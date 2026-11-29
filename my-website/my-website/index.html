@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple HTML-only portfolio website demonstrating semantic navigation and relative links.">
+  <title>Home | My Website</title>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>A simple multi-page website built with HTML.</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="pages/services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="welcome">
+      <h2>Welcome</h2>
+      <p>This site demonstrates how HTML pages can connect through relative links, including links that move into a subfolder and return to the top-level folder.</p>
+      <p><a href="#site-details">Read about this site</a></p>
+    </section>
+    <section id="site-details">
+      <h2>About This Site</h2>
+      <p>Each page has the same navigation menu so visitors can move between Home, About, Services, Projects, and Contact.</p>
+      <p>Study more on <a href="https://www.w3schools.com/">web development </a> and its work on web standards.</p>
+    </section>
+  </main>
+  <footer>
+    <p><a href="contact.html">Contact the site owner</a></p>
+  </footer>
+</body>
+</html>
