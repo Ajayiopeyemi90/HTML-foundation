@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Accessibility Demonstration</title>
+</head>
+<body>
+  <header>
+    <h1>About Us</h1>
+  </header>
+  <main>
+    <section aria-labelledby="team-heading">
+      <h2 id="team-heading">Our Team</h2>
+      <img src="/Assignment-2.9/Screenshot 2026-07-30 072753.png" alt="Our team collaborating around a table">
+    </section>
+
+    <section aria-labelledby="login-heading">
+      <h2 id="login-heading">Log in</h2>
+      <form action="/login" method="post">
+        <button type="submit">Log in</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="name-heading">
+      <h2 id="name-heading">Contact details</h2>
+      <form action="/submit" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+      </form>
+    </section>
+
+    <p><a href="/services">Explore our services</a></p>
+  </main>
+</body>
+</html>
