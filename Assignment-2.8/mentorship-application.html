@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentorship application form</title>
+  <meta name="description" content="Apply to join the mentorship programme by completing this accessible HTML form.">
+</head>
+<body>
+  <header>
+    <h1>Mentorship application form</h1>
+  </header>
+
+  <main>
+    <p>Apply to join the mentorship. Fields marked <strong>required</strong> must be completed; the others are optional. Please do not enter passwords or any other private information that this form does not ask for.</p>
+
+    <!--
+      Form handling decision:
+      method="post"  : the form carries personal details (name, email, phone, date of birth).
+                       GET would put them in the page address, where they can be logged,
+                       bookmarked or shared. POST sends them in the request body instead.
+      action         : placeholder address. No backend is needed for this assignment; a real
+                       server address would replace it.
+    -->
+    <form action="https://example.com/mentorship/apply" method="post">
+
+      <fieldset>
+        <legend>Personal information</legend>
+
+        <p>
+          <label for="full-name">Full name (required)</label><br>
+          <input type="text" id="full-name" name="full_name" required minlength="2" maxlength="100" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="email">Email address (required)</label><br>
+          <input type="email" id="email" name="email" required maxlength="254" autocomplete="email">
+        </p>
+
+        <p>
+          <label for="phone">Phone number (required)</label><br>
+          <input type="tel" id="phone" name="phone" required pattern="\+?[0-9 ]{7,18}" title="7 to 18 digits or spaces, optionally starting with +" aria-describedby="phone-hint" autocomplete="tel">
+          <br><small id="phone-hint">Digits and spaces only, optionally starting with +, for example +234 801 234 5678.</small>
+        </p>
+
+        <p>
+          <label for="dob">Date of birth (required)</label><br>
+          <input type="date" id="dob" name="date_of_birth" required min="1940-01-01" max="2026-11-30" aria-describedby="dob-hint" autocomplete="bday">
+          <br><small id="dob-hint">Used only to confirm you meet the age requirement.</small>
+        </p>
+
+        <p>
+          <label for="gender">Gender (optional)</label><br>
+          <select id="gender" name="gender">
+            <option value="">Choose an option</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="non-binary">Non-binary</option>
+            <option value="prefer-not-to-say">Prefer not to say</option>
+          </select>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Development information</legend>
+
+        <p>
+          <label for="experience">Current experience level (required)</label><br>
+          <select id="experience" name="experience_level" required>
+            <option value="">Choose your level</option>
+            <option value="beginner">Beginner: little or no experience</option>
+            <option value="elementary">Elementary: I have built simple pages or scripts</option>
+            <option value="intermediate">Intermediate: I have completed small projects</option>
+            <option value="advanced">Advanced: I work on real projects</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Areas of interest (select all that apply)</legend>
+          <p>
+            <input type="checkbox" id="interest-web" name="interests" value="web-development">
+            <label for="interest-web">Web development</label><br>
+            <input type="checkbox" id="interest-design" name="interests" value="web-design">
+            <label for="interest-design">Web design</label><br>
+            <input type="checkbox" id="interest-data" name="interests" value="data-analysis">
+            <label for="interest-data">Data analysis</label><br>
+            <input type="checkbox" id="interest-automation" name="interests" value="automation">
+            <label for="interest-automation">Automation</label><br>
+            <input type="checkbox" id="interest-ai" name="interests" value="ai-tools">
+            <label for="interest-ai">AI tools</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred learning track (required, choose one)</legend>
+          <p>
+            <input type="radio" id="track-frontend" name="learning_track" value="front-end" required>
+            <label for="track-frontend">Front-end development</label><br>
+            <input type="radio" id="track-backend" name="learning_track" value="back-end">
+            <label for="track-backend">Back-end development</label><br>
+            <input type="radio" id="track-data" name="learning_track" value="data-analysis">
+            <label for="track-data">Data analysis</label><br>
+            <input type="radio" id="track-automation" name="learning_track" value="automation-ai">
+            <label for="track-automation">Automation and AI</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="github">GitHub profile URL (optional)</label><br>
+          <input type="url" id="github" name="github_url" maxlength="200" pattern="https://github\.com/.+" title="A web address starting with https://github.com/" aria-describedby="github-hint" autocomplete="url">
+          <br><small id="github-hint">For example https://github.com/your-username. Leave blank if you do not have one yet.</small>
+        </p>
+
+        <p>
+          <label for="reason">Why do you want to join the mentorship? (required, 50 to 1000 characters)</label><br>
+          <textarea id="reason" name="reason" rows="7" cols="60" required minlength="50" maxlength="1000"></textarea>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Availability</legend>
+        <fieldset>
+          <legend>When can you usually attend sessions? (required, choose one)</legend>
+          <p>
+            <input type="radio" id="avail-weekday-eve" name="availability" value="weekday-evenings" required>
+            <label for="avail-weekday-eve">Weekday evenings</label><br>
+            <input type="radio" id="avail-weekend-am" name="availability" value="weekend-mornings">
+            <label for="avail-weekend-am">Weekend mornings</label><br>
+            <input type="radio" id="avail-weekend-pm" name="availability" value="weekend-afternoons">
+            <label for="avail-weekend-pm">Weekend afternoons</label><br>
+            <input type="radio" id="avail-flexible" name="availability" value="flexible">
+            <label for="avail-flexible">Flexible</label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <fieldset>
+        <legend>Agreement</legend>
+        <p>
+          <input type="checkbox" id="rules" name="rules_agreement" value="agreed" required>
+          <label for="rules">I have read and agree to follow the mentorship rules (required)</label>
+        </p>
+      </fieldset>
+
+      <p><button type="submit">Submit application</button></p>
+    </form>
+  </main>
+
+  <footer>
+    <p><small>Mentorship application form.</small></p>
+  </footer>
+</body>
+</html>
