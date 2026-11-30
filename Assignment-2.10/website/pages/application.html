@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A sample application form for joining a Stacked Community learning cohort."><title>Community Application | Stacked Community</title></head>
+<body><header><h1>Join a Challenge Cohort</h1><nav aria-label="Main navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../services.html">Learning paths</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../contact.html">Contact</a></li><li><a href="application.html" aria-current="page">Join the community</a></li></ul></nav></header>
+<main><section><h2>Application form</h2><p>This is a static HTML demonstration. It does not transmit or store submissions.</p><form action="#" method="get">
+<p><label for="applicant-name">Full name</label><br><input type="text" id="applicant-name" name="name" autocomplete="name" required minlength="2"></p>
+<p><label for="email">Email address</label><br><input type="email" id="email" name="email" autocomplete="email" required></p>
+<p><label for="phone">Telephone</label><br><input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9+() -]{7,20}" placeholder="+234 000 000 0000"></p>
+<p><label for="experience">Experience level</label><br><select id="experience" name="experience" required><option value="">Choose an option</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></p>
+<fieldset><legend>What would you like to focus on?</legend><label><input type="radio" name="focus" value="workflow" required> Workflow automation</label><br><label><input type="radio" name="focus" value="ai"> AI tools and agents</label><br><label><input type="radio" name="focus" value="community"> Community projects</label></fieldset>
+<fieldset><legend>Agreement</legend><label><input type="checkbox" name="guidelines" value="accepted" required> I agree to follow respectful community guidelines.</label></fieldset>
+<p><label for="motivation">Why would you like to join?</label><br><textarea id="motivation" name="motivation" rows="5" cols="40" required minlength="20" maxlength="500"></textarea></p>
+<button type="submit">Submit application</button>
+</form></section></main><footer><p><a href="../index.html">Back to home</a></p></footer></body></html>
